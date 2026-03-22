@@ -25,6 +25,20 @@ An interactive JSON Schema visualizer built with React, TypeScript, and React Fl
 | [React Flow](https://reactflow.dev/) | Graph rendering (zoom, pan, drag) |
 | [Monaco Editor](https://microsoft.github.io/monaco-editor/) | JSON code editor |
 
+## Acknowledgements
+
+This project is inspired by existing JSON Schema visualization and editing tools:
+
+- JSON Schema Studio  
+  https://studio.ioflux.org/  
+  https://github.com/ioflux-org/studio-json-schema  
+
+- JSON Crack  
+  https://jsoncrack.com/  
+  https://github.com/AykutSarac/jsoncrack  
+
+These tools influenced the design and approach for schema visualization and interaction in this project.
+
 ## Getting Started
 
 ### Prerequisites
